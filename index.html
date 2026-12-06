@@ -2,34 +2,56 @@
 <html lang="zh-CN">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="description" content="肝伴是一款面向乙肝及慢性肝病人群的本地用药提醒与复查档案工具。">
-  <title>肝伴 HepMate｜服药提醒与复查档案</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="用肝伴保存乙肝检查报告、回看 HBV DNA 趋势、记录服药，为下次复诊整理一份 PDF。无需注册，记录保存在本机。支持 iPhone 和 iPad。">
+  <title>肝伴 HepMate｜乙肝复查档案与用药提醒</title>
+  <link rel="icon" href="assets/icon.webp" type="image/webp">
   <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="home.css">
 </head>
-<body>
-  <nav class="nav wrap">
-    <a class="brand" href="./"><span class="mark">肝</span><span>肝伴 HepMate</span></a>
-    <div class="links"><a href="support/">技术支持</a><a href="privacy/">隐私政策</a></div>
-  </nav>
+<body class="home">
+  <header class="top"><nav class="wrap" aria-label="主导航">
+    <a class="brand" href="./"><img src="assets/icon.webp" width="36" height="36" alt=""><span>肝伴 <span lang="en">HepMate</span></span></a>
+    <div class="navlinks"><a href="#visit">复诊准备</a><a href="support/">技术支持</a><a class="navdownload" href="https://apps.apple.com/cn/app/id6777381598">下载 App</a></div>
+  </nav></header>
   <main>
-    <section class="hero wrap">
-      <div>
-        <div class="eyebrow">你的本地健康陪伴</div>
-        <h1>把每一次照护，<br>慢慢坚持下去。</h1>
-        <p class="lead">每日服药打卡、检查趋势、影像文档与复查计划，集中整理在自己的设备上。少一点忙乱，多一点安心。</p>
-        <a class="cta" href="#features">了解主要功能</a>
+    <section class="intro wrap" aria-labelledby="intro-title">
+      <div class="intro-copy">
+        <p class="kicker">乙肝用药与复查记录</p>
+        <h1 id="intro-title">下次复诊，<br>带上<span>每一次记录。</span></h1>
+        <p class="summary">上次的化验单、这段时间的用药、想问医生的问题，都可以放进同一份复诊 PDF。平时慢慢记，就诊时随手翻。</p>
+        <div class="actions"><a class="download" href="https://apps.apple.com/cn/app/id6777381598">在 App Store 下载</a><a class="plain" href="#visit">看看复诊资料</a></div>
+        <p class="compat">支持 iPhone 和 iPad · iOS / iPadOS 18.6 及以上</p>
       </div>
-      <div class="phone" aria-label="肝伴应用界面示意">
-        <div class="screen"><small>今日陪伴</small><h2>晚上好，慢慢来</h2><div class="dose"><small>下一次服药</small><br><strong>22:00</strong><p>恩替卡韦 0.5mg</p><div class="bar"></div><small>保持现在的节奏就很好</small></div></div>
+      <figure class="showcase">
+        <div class="devices"><img class="device trend" src="assets/trend.webp" width="600" height="1304" alt="HBV DNA 检查趋势及历次记录"><img class="device archive" src="assets/archive.webp" width="600" height="1304" alt="肝伴档案界面，按日期显示检查报告与腹部 B 超记录"></div>
+        <figcaption>肝伴实际界面 · 示例数据</figcaption>
+      </figure>
+    </section>
+    <section class="visit" id="visit"><div class="wrap spread">
+      <div><p class="kicker">复诊准备</p><h2>从一份化验单，<br>到一份复诊资料。</h2>
+      <p>拿到检查结果时先把原报告存下来，指标可以稍后补录。等到复诊，按时间范围选好想带的内容，预览 PDF 后再保存或分享。</p>
+      <ul class="checklist"><li>按日期归档化验、影像和原始报告</li><li>按需附上用药记录与想问医生的问题</li><li>自己决定哪些资料带去复诊</li></ul></div>
+      <article class="paper" aria-label="复诊资料内容示例">
+        <header><span>肝伴 · 复诊资料</span><small>内容示例</small></header>
+        <h3>本次复诊摘要</h3><p class="period">资料范围　6 月 1 日至 9 月 1 日</p>
+        <dl><dt>检查记录</dt><dd>6 月、8 月的 HBV DNA 化验单</dd><dt>用药记录</dt><dd>期间的服药打卡与待确认记录</dd><dt>想问医生</dt><dd>下次复查时，我需要带哪些报告？</dd></dl>
+      </article>
+    </div></section>
+    <section class="daily wrap"><h2>两次复诊之间，怎么用肝伴？</h2>
+      <div class="usecases">
+        <article><h3>服药时，记下这一次</h3><p>按自己的用药方案设置时间，到点提醒。回看当天的打卡记录，就能核对哪次已经记过。</p></article>
+        <article><h3>拿到报告，对照上一次</h3><p>记录 HBV DNA、肝功能和甲胎蛋白等指标。按日期查看变化，也能从档案回看原报告。</p></article>
+        <article><h3>约好复查，提前提醒</h3><p>把已经安排好的复查日期记下来，设置提前提醒。就诊前打开档案，把这段时间的资料整理好。</p></article>
       </div>
     </section>
-    <section id="features" class="grid wrap">
-      <article class="card"><div class="icon">✓</div><h2>用药提醒与打卡</h2><p>按照用药计划生成每日安排，到点提醒，并清楚查看今日进度与连续记录。</p></article>
-      <article class="card"><div class="icon">⌁</div><h2>检查档案与趋势</h2><p>记录 HBV DNA、肝功能、AFP、影像和文档，让重要变化按时间串联起来。</p></article>
-      <article class="card"><div class="icon">⌂</div><h2>隐私优先</h2><p>不要求注册账号，健康记录保存在设备本地，由你决定何时导出和分享。</p></article>
+    <section class="download-panel wrap" aria-labelledby="get-title">
+      <div><h2 id="get-title">从最近一份报告开始</h2><p>无需注册，健康记录保存在本机。用 iPhone 或 iPad 打开 App Store 即可下载肝伴。</p>
+        <a class="download" href="https://apps.apple.com/cn/app/id6777381598">在 App Store 下载</a>
+      </div>
+      <figure class="qr"><img src="assets/app-store-qr.png" width="132" height="132" alt="扫码打开肝伴中国大陆 App Store 产品页" loading="lazy"><figcaption>用 iPhone 扫码下载</figcaption></figure>
     </section>
   </main>
-  <footer class="footer"><div class="wrap"><span>© 2026 HepMate</span><span><a href="support/">技术支持</a> · <a href="privacy/">隐私政策</a></span></div></footer>
+  <footer class="footer"><div class="wrap"><span>© 2026 HepMate · 肝伴用于个人健康记录与提醒。</span><span><a href="support/">技术支持</a> · <a href="privacy/">隐私政策</a></span></div></footer>
 </body>
 </html>
