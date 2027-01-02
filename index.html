@@ -1,57 +1,359 @@
 <!doctype html>
-<html lang="zh-CN">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="肝伴帮你整理肝病复查资料。保存肝功能、腹部 B 超等报告，按日期对照检查结果，设置复查与用药提醒，生成复诊 PDF。适合脂肪肝随访、乙肝复查等场景。无需注册，记录保存在本机。">
-  <title>肝伴 HepMate｜肝病记录与复查管理</title>
-  <link rel="icon" href="assets/icon.webp" type="image/webp">
-  <link rel="stylesheet" href="style.css">
-  <link rel="stylesheet" href="home.css">
-</head>
-<body class="home">
-  <header class="top"><nav class="wrap" aria-label="主导航">
-    <a class="brand" href="./"><img src="assets/icon.webp" width="36" height="36" alt=""><span>肝伴 <span lang="en">HepMate</span></span></a>
-    <div class="navlinks"><a href="#visit">复诊准备</a><a href="support/">技术支持</a><a class="navdownload" href="https://apps.apple.com/cn/app/id6777381598">下载 App</a></div>
-  </nav></header>
-  <main>
-    <section class="intro wrap" aria-labelledby="intro-title">
-      <div class="intro-copy">
-        <p class="kicker">肝病记录与复查管理</p>
-        <h1 id="intro-title">这次和上次，<br><span>对照着看。</span></h1>
-        <p class="summary">上次的转氨酶是多少？打开「肝功能」，左右滑动就能查看历次结果和报告原图。无论是脂肪肝随访、乙肝复查，还是其他肝病的日常记录，都可以从一份报告开始。</p>
-        <div class="actions"><a class="download" href="https://apps.apple.com/cn/app/id6777381598">在 App Store 下载</a><a class="plain" href="#visit">看看复诊资料</a></div>
-        <p class="compat">支持 iPhone 和 iPad · 无需注册 · 记录保存在本机</p>
+<html lang="zh-Hans">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>肝伴 HepMate｜肝病记录与复查管理</title>
+    <meta
+      name="description"
+      content="整理肝功能、腹部 B 超等报告，按日期对照结果，记录用药和复查计划，生成复诊 PDF。适用于 iPhone 和 iPad。"
+    />
+    <link rel="canonical" href="https://brave723.github.io/hepmate-site/" />
+    <link rel="alternate" hreflang="zh-Hans" href="https://brave723.github.io/hepmate-site/" />
+    <link rel="alternate" hreflang="en" href="https://brave723.github.io/hepmate-site/en/" />
+    <link rel="alternate" hreflang="x-default" href="https://brave723.github.io/hepmate-site/" />
+    <link rel="icon" href="./assets/icon.webp" />
+    <link rel="stylesheet" href="./style.css?v=295c9cbe8e" />
+    <link rel="stylesheet" href="./home.css?v=6c66bc25fd" />
+    <script src="./site.js?v=e0b6fce42a" defer></script>
+  </head>
+  <body>
+    <a href="#main" class="skip">跳到正文</a>
+    <header class="top">
+      <nav class="wrap bar" aria-label="主导航">
+        <a class="brand" href="./"
+          ><img src="./assets/icon.webp" width="36" height="36" alt="" />肝伴 HepMate</a
+        >
+        <div class="links" id="links">
+          <a href="./#visit">复诊准备</a><a href="./#daily">日常记录</a><a href="./support/">技术支持</a
+          ><a href="./privacy/">隐私政策</a>
+        </div>
+        <a class="language" href="./en/" lang="en" hreflang="en"
+          ><svg
+            class="i"
+            viewBox="0 0 24 24"
+            aria-hidden="true"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.7"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <circle cx="12" cy="12" r="9" />
+            <ellipse cx="12" cy="12" rx="4" ry="9" />
+            <path d="M3 12h18" /></svg
+          >English</a
+        >
+        <a class="button compact" href="https://apps.apple.com/cn/app/id6777381598">下载 App</a>
+        <button type="button" class="menu" aria-expanded="false" aria-controls="links" aria-label="导航菜单">
+          <svg
+            class="i"
+            viewBox="0 0 24 24"
+            aria-hidden="true"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.7"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="M3 7h18M3 17h18" /></svg
+          ><svg
+            class="i"
+            viewBox="0 0 24 24"
+            aria-hidden="true"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.7"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="m5 5 14 14M5 19 19 5" />
+          </svg>
+        </button>
+      </nav>
+    </header>
+    <main id="main">
+      <section class="wrap hero viewer" aria-labelledby="headline">
+        <div class="intro">
+          <p class="category">肝伴 · 肝病随访手册</p>
+          <h1 id="headline">每次肝病复查，<br />都能前后对照</h1>
+          <p class="lead">
+            上次的转氨酶是多少？切换日期，对照两次肝功能报告。无论是脂肪肝随访还是乙肝复查，都能把检查结果和用药记录整理成一份复诊
+            PDF。
+          </p>
+          <div class="actions">
+            <a class="button" href="https://apps.apple.com/cn/app/id6777381598"
+              ><svg
+                class="i"
+                viewBox="0 0 24 24"
+                aria-hidden="true"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.7"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M4 15v5h16v-5M12 3v12m-5-5 5 5 5-5" /></svg
+              >在 App Store 下载</a
+            ><a class="more" href="#visit"
+              >查看复诊资料<svg
+                class="i"
+                viewBox="0 0 24 24"
+                aria-hidden="true"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.7"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M12 3v17m-7-7 7 7 7-7" /></svg
+            ></a>
+          </div>
+          <p class="meta">支持 iPhone 和 iPad　·　无需注册，记录保存在本机</p>
+        </div>
+        <figure class="demo">
+          <div class="desk">
+            <div class="book" aria-hidden="true">
+              <div class="cover">
+                <span>随访手册</span><small>HepMate</small
+                ><img class="engraving" src="./assets/plate.svg" width="240" height="168" alt="" /><i>2026</i>
+              </div>
+            </div>
+            <button
+              type="button"
+              class="device zoom"
+              aria-label="放大查看 · 12 月 23 日肝功能报告，ALT 28 U/L，上次为 31 U/L"
+            >
+              <img
+                width="1206"
+                height="2622"
+                src="./assets/zh/report.webp"
+                alt="12 月 23 日肝功能报告，ALT 28 U/L，上次为 31 U/L"
+                fetchpriority="high"
+              />
+            </button>
+          </div>
+          <figcaption class="selector">
+            <span>示例报告</span
+            ><button
+              type="button"
+              aria-pressed="false"
+              data-src="./assets/zh/previous.webp"
+              data-alt="10 月 16 日肝功能报告，ALT 31 U/L，上次为 34 U/L"
+            >
+              10 月 16 日</button
+            ><button
+              type="button"
+              aria-pressed="true"
+              data-src="./assets/zh/report.webp"
+              data-alt="12 月 23 日肝功能报告，ALT 28 U/L，上次为 31 U/L"
+            >
+              12 月 23 日</button
+            ><button type="button" class="expand" aria-label="放大报告">
+              <svg
+                class="i"
+                viewBox="0 0 24 24"
+                aria-hidden="true"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.7"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M3 10V3h7m4 0h7v7m0 4v7h-7M10 21H3v-7" />
+              </svg>
+            </button>
+          </figcaption>
+        </figure>
+      </section>
+      <section id="visit" class="visit viewer">
+        <div class="wrap split">
+          <div class="copy">
+            <p class="category">复诊准备</p>
+            <h2>见医生时，<br />带上这一份 PDF</h2>
+            <p>
+              从上次就诊到现在，做过哪些检查，用过哪些药？选好日期范围，把想给医生看的内容放进同一份资料。
+            </p>
+            <ul>
+              <li>选择化验结果和影像结论，按需附上原图</li>
+              <li>加入用药方案、服药记录和想问医生的问题</li>
+              <li>在本机预览，自己决定保存到哪里、分享给谁</li>
+            </ul>
+            <div class="selector">
+              <button
+                type="button"
+                aria-pressed="false"
+                data-src="./assets/zh/prepare.webp"
+                data-alt="选择复诊资料"
+              >
+                选择资料</button
+              ><button
+                type="button"
+                aria-pressed="true"
+                data-src="./assets/zh/pdf.webp"
+                data-alt="复诊 PDF 预览"
+              >
+                预览 PDF</button
+              ><button type="button" class="expand" aria-label="放大示例">
+                <svg
+                  class="i"
+                  viewBox="0 0 24 24"
+                  aria-hidden="true"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.7"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M3 10V3h7m4 0h7v7m0 4v7h-7M10 21H3v-7" />
+                </svg>
+              </button>
+            </div>
+          </div>
+          <figure class="paper">
+            <button type="button" class="device zoom" aria-label="放大查看 · 复诊 PDF 预览">
+              <img width="1206" height="2622" src="./assets/zh/pdf.webp" alt="复诊 PDF 预览" loading="lazy" />
+            </button>
+            <figcaption>示例数据，点击图片可放大</figcaption>
+          </figure>
+        </div>
+      </section>
+      <section class="wrap daily split viewer" id="daily">
+        <div class="copy">
+          <p class="category">日常记录</p>
+          <h2>两次复诊之间</h2>
+          <div class="steps">
+            <div class="step">
+              <button
+                type="button"
+                aria-pressed="true"
+                data-src="./assets/zh/scan.webp"
+                data-alt="拍照存下化验单"
+              >
+                拍照存下化验单
+              </button>
+              <p>
+                拍照或从相册导入，在本机识别部分指标。对着原图核对日期、数值和单位，也可以先存照片，稍后再核对。
+              </p>
+            </div>
+            <div class="step">
+              <button
+                type="button"
+                aria-pressed="false"
+                data-src="./assets/zh/archive.webp"
+                data-alt="按名称查找历次报告"
+              >
+                按名称查找历次报告
+              </button>
+              <p>
+                同类报告用同一个名称保存。在“档案”里打开“肝功能”，左右滑动就能切换日期，查看当时的结果和原图。
+              </p>
+            </div>
+            <div class="step">
+              <button
+                type="button"
+                aria-pressed="false"
+                data-src="./assets/zh/followup.webp"
+                data-alt="记下下次复查日期"
+              >
+                记下下次复查日期
+              </button>
+              <p>
+                选好复查日期和提前提醒的天数。“今日”会显示下次安排，做完检查可以标记完成，时间有变也能改期。
+              </p>
+            </div>
+            <div class="step">
+              <button
+                type="button"
+                aria-pressed="false"
+                data-src="./assets/zh/today.webp"
+                data-alt="服药后，点一下记录"
+              >
+                服药后，点一下记录
+              </button>
+              <p>
+                按自己的用药方案设置提醒。服药后点“记录已服”，忘记打卡可以补记。开启库存追踪后，还能看到补药提示。
+              </p>
+            </div>
+            <div class="step">
+              <button
+                type="button"
+                aria-pressed="false"
+                data-src="./assets/zh/calendar.webp"
+                data-alt="按月回顾服药记录"
+              >
+                按月回顾服药记录
+              </button>
+              <p>打开“用药回顾”，按日期查看已服、漏服和待确认的记录。点进具体一天，可以核对或更正。</p>
+            </div>
+          </div>
+        </div>
+        <figure>
+          <button type="button" class="device zoom" aria-label="放大查看 · 拍照存下化验单">
+            <img width="1206" height="2622" src="./assets/zh/scan.webp" alt="拍照存下化验单" loading="lazy" />
+          </button>
+        </figure>
+      </section>
+      <section class="get">
+        <div class="wrap split">
+          <div>
+            <h2>从最近一份报告开始</h2>
+            <p>打开“档案”，点“扫描报告”。即使没有用药计划，也可以直接保存检查结果。</p>
+            <a class="button" href="https://apps.apple.com/cn/app/id6777381598"
+              ><svg
+                class="i"
+                viewBox="0 0 24 24"
+                aria-hidden="true"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.7"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M4 15v5h16v-5M12 3v12m-5-5 5 5 5-5" /></svg
+              >在 App Store 下载</a
+            >
+          </div>
+          <figure>
+            <img
+              width="148"
+              height="148"
+              loading="lazy"
+              src="./assets/app-store-qr.png?v=a56ab30f70"
+              alt="扫码打开肝伴 App Store 页面"
+            />
+            <figcaption>用 iPhone 或 iPad 扫码下载</figcaption>
+          </figure>
+        </div>
+      </section>
+      <dialog aria-label="查看示例界面">
+        <form method="dialog">
+          <button aria-label="关闭预览">
+            <svg
+              class="i"
+              viewBox="0 0 24 24"
+              aria-hidden="true"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.7"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="m5 5 14 14M5 19 19 5" />
+            </svg>
+          </button>
+        </form>
+        <img alt="" />
+      </dialog>
+    </main>
+    <footer>
+      <div class="wrap foot">
+        <div>
+          <strong>© 2027 HepMate</strong>
+          <p>肝伴只用于个人记录与提醒，不提供诊断或治疗建议。</p>
+        </div>
+        <nav aria-label="页脚"><a href="./support/">技术支持</a><a href="./privacy/">隐私政策</a></nav>
       </div>
-      <figure class="showcase">
-        <div class="devices"><img class="device trend" src="assets/report-review.webp" width="600" height="1304" alt="肝功能报告核对页，可对照原图核对转氨酶等结果"><img class="device archive" src="assets/archive.webp" width="600" height="1304" alt="肝伴档案页，按名称整理肝功能、甲胎蛋白和乙肝病毒 DNA 等报告"></div>
-        <figcaption>肝伴实际界面 · 示例数据</figcaption>
-      </figure>
-    </section>
-    <section class="visit" id="visit"><div class="wrap spread">
-      <div><p class="kicker">复诊准备</p><h2>下次复诊，<br>带上一份 PDF。</h2>
-      <p>医生问起上次检查的结果，不用再翻相册。选好时间范围，把这段时间的检查、用药和想问的问题整理在一起。</p>
-      <ul class="checklist"><li>勾选化验结果、影像结论，按需附上原图</li><li>按需附上用药方案和这段时间的服药记录</li><li>先预览，再决定是否保存或分享</li></ul></div>
-      <article class="paper" aria-label="复诊资料内容示例">
-        <header><span>肝伴 · 复诊资料</span><small>内容示例</small></header>
-        <h3>本次复诊摘要</h3><p class="period">资料范围　6 月 1 日至 9 月 1 日</p>
-        <dl><dt>检查记录</dt><dd>6 月和 8 月的肝功能报告、8 月的腹部 B 超</dd><dt>用药记录</dt><dd>这三个月的服药记录和待确认的日期</dd><dt>想问医生</dt><dd>和上次相比，哪些指标的变化值得留意？</dd></dl>
-      </article>
-    </div></section>
-    <section class="daily wrap"><h2>两次复诊之间，怎么用肝伴？</h2>
-      <div class="usecases">
-        <article><h3>拿到报告，拍照归档</h3><p>拍照或从相册导入化验单，肝伴会在本机识别部分指标。对照原图核对日期、数值和单位，忙的时候也可以先存照片。</p></article>
-        <article><h3>约好复查，提前提醒</h3><p>把约好的日期记进「复查计划」。在「今日」就能看到下一次复查，做完可以标记完成，时间变了也能改期。</p></article>
-        <article><h3>需要服药，随手记下</h3><p>按自己的用药方案设置提醒。服药后轻点记录，忘记打卡可以补记。开启库存追踪后，药量不足时还会提示补药。</p></article>
-      </div>
-    </section>
-    <section class="download-panel wrap" aria-labelledby="get-title">
-      <div><h2 id="get-title">从最近一份报告开始</h2><p>没有用药计划也可以用。在「档案」里点「扫描报告」，存下最近的化验单，下次复查时就能对照。</p>
-        <a class="download" href="https://apps.apple.com/cn/app/id6777381598">在 App Store 下载</a>
-      </div>
-      <figure class="qr"><img src="assets/app-store-qr.png" width="132" height="132" alt="扫码打开肝伴中国大陆 App Store 产品页" loading="lazy"><figcaption>用 iPhone 扫码下载</figcaption></figure>
-    </section>
-  </main>
-  <footer class="footer"><div class="wrap"><span>© 2026 HepMate · 肝伴仅用于个人记录与提醒，不提供诊断或治疗建议。</span><span><a href="support/">技术支持</a> · <a href="privacy/">隐私政策</a></span></div></footer>
-</body>
+    </footer>
+  </body>
 </html>

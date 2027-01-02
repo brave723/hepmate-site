@@ -1,0 +1,385 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>HepMate | Liver test records and follow-up reminders</title>
+    <meta
+      name="description"
+      content="Keep liver tests and ultrasound reports together, compare results, track doses and prepare a visit PDF. For iPhone and iPad."
+    />
+    <link rel="canonical" href="https://brave723.github.io/hepmate-site/en/" />
+    <link rel="alternate" hreflang="zh-Hans" href="https://brave723.github.io/hepmate-site/" />
+    <link rel="alternate" hreflang="en" href="https://brave723.github.io/hepmate-site/en/" />
+    <link rel="alternate" hreflang="x-default" href="https://brave723.github.io/hepmate-site/" />
+    <link rel="icon" href=".././assets/icon.webp" />
+    <link rel="stylesheet" href="../style.css?v=295c9cbe8e" />
+    <link rel="stylesheet" href="../home.css?v=6c66bc25fd" />
+    <script src="../site.js?v=e0b6fce42a" defer></script>
+  </head>
+  <body>
+    <a href="#main" class="skip">Skip to content</a>
+    <header class="top">
+      <nav class="wrap bar" aria-label="Main">
+        <a class="brand" href="./"
+          ><img src=".././assets/icon.webp" width="36" height="36" alt="" />HepMate</a
+        >
+        <div class="links" id="links">
+          <a href="./#visit">Visit summary</a><a href="./#daily">Daily care</a><a href="./support/">Support</a
+          ><a href="./privacy/">Privacy</a>
+        </div>
+        <a class="language" href=".././" lang="zh-Hans" hreflang="zh-Hans"
+          ><svg
+            class="i"
+            viewBox="0 0 24 24"
+            aria-hidden="true"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.7"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <circle cx="12" cy="12" r="9" />
+            <ellipse cx="12" cy="12" rx="4" ry="9" />
+            <path d="M3 12h18" /></svg
+          >简体中文</a
+        >
+        <a class="button compact" href="https://apps.apple.com/app/id6777381598">Get the app</a>
+        <button type="button" class="menu" aria-expanded="false" aria-controls="links" aria-label="Menu">
+          <svg
+            class="i"
+            viewBox="0 0 24 24"
+            aria-hidden="true"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.7"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="M3 7h18M3 17h18" /></svg
+          ><svg
+            class="i"
+            viewBox="0 0 24 24"
+            aria-hidden="true"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.7"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="m5 5 14 14M5 19 19 5" />
+          </svg>
+        </button>
+      </nav>
+    </header>
+    <main id="main">
+      <section class="wrap hero viewer" aria-labelledby="headline">
+        <div class="intro">
+          <p class="category">HepMate for iPhone and iPad</p>
+          <h1 id="headline">Your liver tests,<br />visit by visit</h1>
+          <p class="lead">
+            Compare liver panels by date, track medication and bring one PDF to your next visit. Use HepMate
+            for fatty liver follow-ups, hepatitis B monitoring or other liver care.
+          </p>
+          <div class="actions">
+            <a class="button" href="https://apps.apple.com/app/id6777381598"
+              ><svg
+                class="i"
+                viewBox="0 0 24 24"
+                aria-hidden="true"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.7"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M4 15v5h16v-5M12 3v12m-5-5 5 5 5-5" /></svg
+              >Download on the App Store</a
+            ><a class="more" href="#visit"
+              >Visit summary<svg
+                class="i"
+                viewBox="0 0 24 24"
+                aria-hidden="true"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.7"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M12 3v17m-7-7 7 7 7-7" /></svg
+            ></a>
+          </div>
+          <p class="meta">No account needed. Your records stay on your device.</p>
+        </div>
+        <figure class="demo">
+          <div class="desk">
+            <div class="book" aria-hidden="true">
+              <div class="cover">
+                <span>Liver journal</span><small>HepMate</small
+                ><img class="engraving" src="../assets/plate.svg" width="240" height="168" alt="" /><i
+                  >2026</i
+                >
+              </div>
+            </div>
+            <button
+              type="button"
+              class="device zoom"
+              aria-label="Enlarge · Dec 23 liver panel, ALT 28 U/L, previously 31 U/L"
+            >
+              <img
+                width="1206"
+                height="2622"
+                src="../assets/en/report.webp"
+                alt="Dec 23 liver panel, ALT 28 U/L, previously 31 U/L"
+                fetchpriority="high"
+              />
+            </button>
+          </div>
+          <figcaption class="selector">
+            <span>Sample report</span
+            ><button
+              type="button"
+              aria-pressed="false"
+              data-src="../assets/en/previous.webp"
+              data-alt="Oct 16 liver panel, ALT 31 U/L, previously 34 U/L"
+            >
+              Oct 16</button
+            ><button
+              type="button"
+              aria-pressed="true"
+              data-src="../assets/en/report.webp"
+              data-alt="Dec 23 liver panel, ALT 28 U/L, previously 31 U/L"
+            >
+              Dec 23</button
+            ><button type="button" class="expand" aria-label="Enlarge report">
+              <svg
+                class="i"
+                viewBox="0 0 24 24"
+                aria-hidden="true"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.7"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M3 10V3h7m4 0h7v7m0 4v7h-7M10 21H3v-7" />
+              </svg>
+            </button>
+          </figcaption>
+        </figure>
+      </section>
+      <section id="visit" class="visit viewer">
+        <div class="wrap split">
+          <div class="copy">
+            <p class="category">Visit summary</p>
+            <h2>One PDF for your<br />next appointment</h2>
+            <p>
+              Choose the dates you want to cover. Bring the reports, medication history and questions you want
+              to discuss together in one file.
+            </p>
+            <ul>
+              <li>Select lab results, imaging findings and original scans.</li>
+              <li>Include your doses, medication plan and questions.</li>
+              <li>Preview on your device, then choose where to save or share.</li>
+            </ul>
+            <div class="selector">
+              <button
+                type="button"
+                aria-pressed="false"
+                data-src="../assets/en/prepare.webp"
+                data-alt="Choosing visit records"
+              >
+                Select records</button
+              ><button
+                type="button"
+                aria-pressed="true"
+                data-src="../assets/en/pdf.webp"
+                data-alt="Sample visit PDF"
+              >
+                Preview PDF</button
+              ><button type="button" class="expand" aria-label="Enlarge example">
+                <svg
+                  class="i"
+                  viewBox="0 0 24 24"
+                  aria-hidden="true"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.7"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M3 10V3h7m4 0h7v7m0 4v7h-7M10 21H3v-7" />
+                </svg>
+              </button>
+            </div>
+          </div>
+          <figure class="paper">
+            <button type="button" class="device zoom" aria-label="Enlarge · Sample visit PDF">
+              <img
+                width="1206"
+                height="2622"
+                src="../assets/en/pdf.webp"
+                alt="Sample visit PDF"
+                loading="lazy"
+              />
+            </button>
+            <figcaption>Sample data. Select the image to enlarge.</figcaption>
+          </figure>
+        </div>
+      </section>
+      <section class="wrap daily split viewer" id="daily">
+        <div class="copy">
+          <p class="category">Daily care</p>
+          <h2>Between visits</h2>
+          <div class="steps">
+            <div class="step">
+              <button
+                type="button"
+                aria-pressed="true"
+                data-src="../assets/en/scan.webp"
+                data-alt="Scan a lab report"
+              >
+                Scan a lab report
+              </button>
+              <p>
+                Take a photo or choose one from your library. HepMate reads supported lab values on your
+                device. Check the date, values and units against the original, now or later.
+              </p>
+            </div>
+            <div class="step">
+              <button
+                type="button"
+                aria-pressed="false"
+                data-src="../assets/en/archive.webp"
+                data-alt="Find a past report"
+              >
+                Find a past report
+              </button>
+              <p>
+                Save similar reports under one name. Open Liver function in Records and swipe between dates to
+                see each set of results alongside its original.
+              </p>
+            </div>
+            <div class="step">
+              <button
+                type="button"
+                aria-pressed="false"
+                data-src="../assets/en/followup.webp"
+                data-alt="Remember a follow-up"
+              >
+                Remember a follow-up
+              </button>
+              <p>
+                Set a date and choose how many days ahead to be reminded. Check Today for the next
+                appointment, then mark it complete or reschedule it.
+              </p>
+            </div>
+            <div class="step">
+              <button
+                type="button"
+                aria-pressed="false"
+                data-src="../assets/en/today.webp"
+                data-alt="Log a dose"
+              >
+                Log a dose
+              </button>
+              <p>
+                Set reminders to match your medication plan. Tap Mark as taken after a dose or add a missed
+                entry later. Turn on inventory tracking for refill reminders.
+              </p>
+            </div>
+            <div class="step">
+              <button
+                type="button"
+                aria-pressed="false"
+                data-src="../assets/en/calendar.webp"
+                data-alt="Review the month"
+              >
+                Review the month
+              </button>
+              <p>
+                In Medication, see which doses you took, missed or still need to confirm. Choose a day to
+                check or correct its entries.
+              </p>
+            </div>
+          </div>
+        </div>
+        <figure>
+          <button type="button" class="device zoom" aria-label="Enlarge · Scan a lab report">
+            <img
+              width="1206"
+              height="2622"
+              src="../assets/en/scan.webp"
+              alt="Scan a lab report"
+              loading="lazy"
+            />
+          </button>
+        </figure>
+      </section>
+      <section class="get">
+        <div class="wrap split">
+          <div>
+            <h2>Start with your latest report</h2>
+            <p>
+              Open Records and tap Scan report. You can keep track of tests even without a medication plan.
+            </p>
+            <a class="button" href="https://apps.apple.com/app/id6777381598"
+              ><svg
+                class="i"
+                viewBox="0 0 24 24"
+                aria-hidden="true"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.7"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M4 15v5h16v-5M12 3v12m-5-5 5 5 5-5" /></svg
+              >Download on the App Store</a
+            >
+          </div>
+          <figure>
+            <img
+              width="148"
+              height="148"
+              loading="lazy"
+              src="../assets/en/app-store.png"
+              alt="Scan to open HepMate on the App Store"
+            />
+            <figcaption>Scan with your iPhone or iPad</figcaption>
+          </figure>
+        </div>
+      </section>
+      <dialog aria-label="Screen preview">
+        <form method="dialog">
+          <button aria-label="Close preview">
+            <svg
+              class="i"
+              viewBox="0 0 24 24"
+              aria-hidden="true"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.7"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="m5 5 14 14M5 19 19 5" />
+            </svg>
+          </button>
+        </form>
+        <img alt="" />
+      </dialog>
+    </main>
+    <footer>
+      <div class="wrap foot">
+        <div>
+          <strong>© 2027 HepMate</strong>
+          <p>
+            HepMate is for personal records and reminders. It does not provide diagnoses or treatment advice.
+          </p>
+        </div>
+        <nav aria-label="Footer"><a href="./support/">Support</a><a href="./privacy/">Privacy</a></nav>
+      </div>
+    </footer>
+  </body>
+</html>
